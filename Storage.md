@@ -1,0 +1,4 @@
+1. **S3 (Simple Storage Service)** — Storage service of AWS in which we can store objects like files, folders, images, documents, songs, etc. It cannot be used to install software, games or Operating System.
+2. **EFS (Elastic File System)** — Provides file storage for use with your EC2 instances. It uses NFSv4 protocol and can beused concurrently by thousands of instances.
+3. **Glacier** — It is an extremely low-cost archival service to store files for a long time like a few years or even decades.
+4. **Storage Gateway** — It is a virtual machine that you install on your on-premise servers. Your on-premise data can be backed up to AWS providing more durability.
