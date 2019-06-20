@@ -1,0 +1,3 @@
+1. **DMS (Database Migration Service)** — It can be used to migrate on-site databases to AWS. It also allows you to migrate from one type of database to another. Eg -from Oracle to MySQL.
+2. **SMS (Server Migration Service)** — It allows you to migrate on-site servers to AWS easily and quickly.
+3. **Snowball** — It is a briefcase sized appliance that can be used to send terabytes of data inside and outside of AWS.
