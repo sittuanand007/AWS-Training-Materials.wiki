@@ -1,0 +1,2 @@
+1. **WorkSpaces** — It is a VDI (Virtual Desktop Infrastructure). Allows you to use remote desktops in the cloud
+2. **AppStream 2.0** — A way of streaming desktop applications to your users in the web browser. Eg: Using MS Word in Google Chrome.
