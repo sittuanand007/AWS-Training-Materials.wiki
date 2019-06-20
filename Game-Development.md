@@ -1,0 +1,1 @@
+1. **GameLift** — It is a service managed by AWS that can used to host dedicated game servers. It seamlessly scales without taking your game offline.
