@@ -1,0 +1,1 @@
+> AWS holds 69% share of the global cloud computing market. Some of the prominent companies who use AWS as their backbone are Kelloggs, Netflix, Adobe, Airbnb and General Electric. Irrespective of the size of an organization, everyone has started to adopt cloud services in one way or the other, and AWS is the major player in the cloud services industry. > 
